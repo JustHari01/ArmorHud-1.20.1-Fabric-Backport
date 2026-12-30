@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "armor_hud",
+  "version": "0.4.0+1.20.1-unofficial.1",
+  "name": "Armor Hud by Mcjunky33 (UNOFFICIAL)",
+  "description": "Customizable Armor Hud with customizable durability HUD",
+  "authors": [
+    "Mcjunky33"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/ArmorHud-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/armor_hud/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "de.mcjunky33.armor_hud.client.Armor_hudClient"
+    ],
+    "modmenu": [
+      "de.mcjunky33.armor_hud.client.config.ModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*",
+    "modmenu": ">=7.2.2"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
