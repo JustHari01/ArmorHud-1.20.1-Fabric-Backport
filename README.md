@@ -14,4 +14,3 @@ Unofficial backport by JustHari01 of [Armor Hud by Mcjunky33](https://modrinth.c
 
 Use Gradle 8.14.3 with JDK 21 and run `gradle build`. The release targets Java 17 and is written to `build/libs`.
 
-AI tools assisted with porting, icon design, testing and documentation.
